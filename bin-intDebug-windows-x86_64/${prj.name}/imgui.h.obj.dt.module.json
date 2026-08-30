@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "F:\\VS2026Project\\Flame\\Flame\\vendor\\ImGui\\bin-intDebug-windows-x86_64\\${prj.name}\\imgui.obj",
+            "outputs": [
+                "F:\\VS2026Project\\Flame\\Flame\\vendor\\ImGui\\bin-intDebug-windows-x86_64\\${prj.name}\\imgui.h.obj.dt.module.json",
+                "F:\\VS2026Project\\Flame\\Flame\\vendor\\ImGui\\bin-intDebug-windows-x86_64\\${prj.name}\\imgui.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
